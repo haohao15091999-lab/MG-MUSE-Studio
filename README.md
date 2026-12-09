@@ -2,7 +2,9 @@
 
 [![Tải Bộ Cài Windows](https://img.shields.io/badge/⬇_TẢI_NGAY_BỘ_CÀI_WINDOWS-v1.0.163_(198_MB)-f59e0b?style=for-the-badge)](https://github.com/haohao15091999-lab/MG-MUSE-Studio/releases/latest/download/MG_MUSE_Ban_Giao_Khach.zip)
 [![Zalo Hỗ Trợ](https://img.shields.io/badge/💬_Zalo_Hỗ_Trợ_&_Cấp_Key-0386065021-0ea5e9?style=for-the-badge)](https://zalo.me/0386065021)
+[![Free Test 24h](https://img.shields.io/badge/🎁_FREE_TEST_24H-LIÊN_HỆ_ADMIN_NHẬN_KEY-10b981?style=for-the-badge)](https://zalo.me/0386065021)
 
+> 🎁 **FREE TEST 24H MIỄN PHÍ:** Tải phần mềm về mở lên copy **Mã Máy (HWID)** nhắn qua **Zalo Admin [0386065021](https://zalo.me/0386065021)** để nhận Key test 24h miễn phí!
 > 🔑 **Mật khẩu giải nén file ZIP:** `1234`
 > ⚡ **Tải về giải nén mở `MG MUSE.exe` là chạy ngay 100%** — Không cần cài đặt thêm bất kỳ phần mềm hay môi trường phụ nào!
 > 🔄 **Liên thông khách hàng cũ SkillFrame:** Máy đã kích hoạt **SkillFrame** trước đó mở lên tự nhận bản quyền VIP ngay (hoặc dán thẳng mã Key `SFK1-...` / `SF1...` cũ vào là dùng được luôn, không cần xin cấp lại Key).
