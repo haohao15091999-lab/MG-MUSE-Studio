@@ -1,9 +1,11 @@
 # 🎬 MG MUSE v1.0.163 — Phần Mềm Tự Động Tạo Ảnh 2K & Video AI Hàng Loạt
 
 [![Tải Bộ Cài Windows](https://img.shields.io/badge/⬇_TẢI_NGAY_BỘ_CÀI_WINDOWS-v1.0.163_(198_MB)-f59e0b?style=for-the-badge)](https://github.com/haohao15091999-lab/MG-MUSE-Studio/releases/latest/download/MG_MUSE_Ban_Giao_Khach.zip)
+[![Tải Qua Google Drive](https://img.shields.io/badge/📥_TẢI_NGAY_GOOGLE_DRIVE_(DỰ_PHÒNG)-198_MB-2563eb?style=for-the-badge)](https://drive.google.com/drive/folders/1bAkhXakIOlXz7eV2pE5Ka6srQFbWoUzn)
 [![Free Test 24h](https://img.shields.io/badge/🎁_FREE_TEST_24H-LIÊN_HỆ_ADMIN_NHẬN_KEY-10b981?style=for-the-badge)](https://zalo.me/0386065021)
 [![Zalo Hỗ Trợ](https://img.shields.io/badge/💬_Zalo_Admin_Hỗ_Trợ-0386065021-0ea5e9?style=for-the-badge)](https://zalo.me/0386065021)
 
+> 📥 **Link tải dự phòng Google Drive (tải ngay):** https://drive.google.com/drive/folders/1bAkhXakIOlXz7eV2pE5Ka6srQFbWoUzn
 > 🎁 **FREE TEST 24H MIỄN PHÍ:** Tải phần mềm về mở lên, copy **Mã Máy (HWID)** gửi qua **Zalo Admin: [0386065021](https://zalo.me/0386065021)** để nhận **Key dùng thử 24 giờ miễn phí** đầy đủ tính năng!
 > 🔑 **Mật khẩu giải nén file ZIP:** `1234`
 > ⚡ **Tải về mở `MG MUSE.exe` là chạy ngay 100%** — Không cần cài đặt thêm Python, Node.js hay bất kỳ phần mềm phụ nào!
@@ -57,7 +59,7 @@ Bạn **không cần biết lập trình** và **không cần máy tính cấu h
 ## 🚀 4. Hướng Dẫn Set Up & Sử Dụng Từ A → Z Cho Người Mới (5 Bước Cầm Tay Chỉ Việc)
 
 ### Bước 1: Tải Về, Giải Nén & Nhận Key Free Test 24h
-1. Bấm tải file **[MG_MUSE_Ban_Giao_Khach.zip](https://github.com/haohao15091999-lab/MG-MUSE-Studio/releases/latest/download/MG_MUSE_Ban_Giao_Khach.zip)** (nằm ở phần **Releases / Assets** bên phải màn hình).
+1. Bấm tải file **[MG_MUSE_Ban_Giao_Khach.zip](https://github.com/haohao15091999-lab/MG-MUSE-Studio/releases/latest/download/MG_MUSE_Ban_Giao_Khach.zip)** (nằm ở phần **Releases / Assets** bên phải màn hình) hoặc tải ngay qua **[📥 Link tải dự phòng Google Drive](https://drive.google.com/drive/folders/1bAkhXakIOlXz7eV2pE5Ka6srQFbWoUzn)**.
 2. Click chuột phải chọn giải nén bằng mật khẩu **`1234`**.
 3. Mở thư mục vừa giải nén, nhấp đúp vào **`MG MUSE.exe`**.
 4. Bấm nút **`📋 Chép Mã Máy`** gửi qua **Zalo Admin [0386065021](https://zalo.me/0386065021)** để nhận **Key Free Test 24h** (hoặc Key VIP), dán vào ô kích hoạt rồi bấm **`Vào Bàn Dựng MG MUSE`**.
